@@ -10,3 +10,9 @@ Some more technical details of our implementation can on the following pages:
 * [[Members & Users|Members Table]]
 * [[Service Layer|Service Layer]]
 
+## Planned Feature List
+
+This is currently split into two lists:
+
+* [[Features we are porting from HMS 1|Features - Porting]]
+* [[New features|Features - Additional]]
