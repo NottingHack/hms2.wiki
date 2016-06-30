@@ -16,6 +16,7 @@
 * Trustee / Finance reports
   * Low payers audit
   * Snackspace vs Tool usage
+  * Access log interface (see who's used the space for a given period of time)
 * Team member management
   * Automatic email
   * Google drive permissions
