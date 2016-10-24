@@ -20,4 +20,24 @@ Over time we will be building up an increasing number of specialised CSS classes
 
 ## Exploit Foundation
 
-HMS hasn't excluded any parts of Foundation (yet), so the full capability of Foundation Sites 6 is available if required.
+HMS hasn't excluded any parts of Foundation (yet), so the full capability of Foundation Sites 6 is available if required. Foundation's components will automatically follow HMS themeing and style. Any which don't can be persuaded to do so, and may just require some extra customisation.
+
+## Create new specialised styles if required
+
+Specialised styles live in app.scss. Use the Foundation mixins or inherit from Foundation classes in order to get the basics of what you need, then add specific CSS from there.
+
+## Use Flexbox
+
+HMS uses the Flexbox-based grid from Foundation, and the core page template is based on a Flexbox implementation of the "Holy Grail" layout. So, feel free to use more Flexbox within pages if required, just be careful of the behaviour of flex children which are also Flexbox parents, as they can start behaving in surprising ways.
+
+## Be adaptive
+
+Foundation grid provides a variety of `small-*` `medium-*` `large-*` classes to allow grid rows to break at smaller screen sizes (actually it is more logical to think of it as changing at larger sizes, as it's defined from small on upwards). The core layout exploits this, including the ability of the Flexbox grid to re-order elements at different screen sizes.
+
+## Don't rely solely on colour
+
+Standard advice: don't rely solely on colour to distinguish page elements. Colour-blind people and those with various other visual impairments won't thank you for it.
+
+## Don't invent your own colours unless you have to
+
+There is a palette of colours provided by the core stylesheet. Use those as much as you can, or add new SASS variables to _settings.scss with them in, and relevant classes to app.scss or entries to the Foundation colour palette in _settings.scss to use them. Do *not* hard code colour values into HTML.
