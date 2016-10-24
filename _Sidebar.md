@@ -1,4 +1,4 @@
 **Table of Contents**
 
-* [[111|Contributing-Index]]
+* [[How to Contribute|Contributing-Index]]
 * [[Users & Permissions|Users-Index]]
