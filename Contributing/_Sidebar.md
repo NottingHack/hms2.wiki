@@ -1,6 +1,6 @@
 **Table of Contents**
 
-* ***[[How to Contribute|Contributing-Index]]**
+* **[[How to Contribute|Contributing-Index]]**
   * Subpage
 * [[Users & Permissions|Users-Index]]
 * [[The Frontend|Frontend-Index]]
