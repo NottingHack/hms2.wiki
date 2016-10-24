@@ -18,6 +18,20 @@ Almost all pages should use the standard layout template. This provides the head
 
 Over time we will be building up an increasing number of specialised CSS classes for HMS's style. Check these first! There will be some documentation on the wiki, but the most up to date way will always be to examine existing examples of something similar to what you want to do.
 
+### Mark up forms
+
+Our current markup for form controls uses some custom classes based on Foundation flex grids.
+
+    <div class="row">
+        <label class="form-label" for="controlid">Label text</label>
+        <div class="form-control">
+            <input type="text" id="controlid"></input>
+            @if (errors for this control)
+                <p class="help-text">{{error text}}</p>
+            @endif
+        </div>
+    </div>
+
 ## Exploit Foundation
 
 HMS hasn't excluded any parts of Foundation (yet), so the full capability of Foundation Sites 6 is available if required. Foundation's components will automatically follow HMS themeing and style. Any which don't can be persuaded to do so, and may just require some extra customisation.
