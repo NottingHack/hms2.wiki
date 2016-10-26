@@ -1,6 +1,6 @@
 **Table of Contents**
 
-* [[Home|Home.md]]
+* [[Home.md]]
 * [[How to Contribute|Contributing-Index]]
 * [[Users & Permissions|Users-Index]]
 * [[The Frontend|Frontend-Index]]
