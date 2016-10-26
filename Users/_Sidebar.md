@@ -1,5 +1,6 @@
 **Table of Contents**
 
+* [[Home|Home.md]]
 * [[How to Contribute|Contributing-Index]]
 * **[[Users & Permissions|Users-Index]]**
   * [[Authentication|Users-Authentication]]
