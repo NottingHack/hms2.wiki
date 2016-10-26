@@ -27,7 +27,7 @@ Where do you put those files? Fat or thin controllers? This section covers that 
 
 We use the Doctrine object relational mapper (ORM) for connection to the database. Details of how to use this, as well as implementation specific information is contained here.
 
-## Roadmap
+## Our Roadmap
 
 Where are going? Our roadmap
 
