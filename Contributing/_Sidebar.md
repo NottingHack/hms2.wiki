@@ -1,8 +1,9 @@
 **Table of Contents**
 
 * **[[How to Contribute|Contributing-Index]]**
-  * Subpage
+  * [[Software Team|Contributing-Software-Team]]
 * [[Users & Permissions|Users-Index]]
 * [[The Frontend|Frontend-Index]]
 * [[Application Structure|App-Index]]
+* [[Database & ORM|Database-Index]]
 * [[Roadmap|Roadmap-Index]]
