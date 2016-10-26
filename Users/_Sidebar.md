@@ -1,6 +1,6 @@
 **Table of Contents**
 
-* [[Home|Home.md]]
+* [Home](https://github.com/NottingHack/hms2/wiki)
 * [[How to Contribute|Contributing-Index]]
 * **[[Users & Permissions|Users-Index]]**
   * [[Authentication|Users-Authentication]]
