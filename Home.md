@@ -29,10 +29,4 @@ We use the Doctrine object relational mapper (ORM) for connection to the databas
 
 ## Our Roadmap
 
-Where are going? Our roadmap
-
-Some more technical details of our implementation can on the following pages:
-
-* [[Authentication|Authentication]] & [[Authorisation|Authorisation]]
-* [[Members & Users|Members Table]]
-* [[Service Layer|Service Layer]]
+Where are going? Our roadmap.
