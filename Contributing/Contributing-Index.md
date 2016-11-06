@@ -26,3 +26,29 @@ If you have write access to this repository (you are member of the Nottingham Ha
 If you don't have write access to this repository, you can fork it into your own profile and start a pull request from there.
 
 All pull requests need an approving review before they can be merged.
+
+## Debuging
+
+The Vagrant enviroment includes xdebug
+
+Xdebug documentation can be found at https://xdebug.org/docs/
+
+###PHPStorm
+PHPStorem has build in support
+Setup via Debug "Edit configurations" -> "Add New Configuration" -> "PHP Web Aplication". 
+Absolute path on set should be "/vagrant"
+
+###SublimeText
+Use the "Xdebug client" via package control and this guide https://www.sitepoint.com/debugging-xdebug-sublime-text-3/
+Use the following in you sublime project settings, replacing with correct path to your working copy
+
+```
+"settings": {
+    "xdebug": {
+         "url": "http://hmsdev/",
+         "path_mapping": {
+            "/vagrant/" : "/YOUR/PATH/TO/PROJECT/hms2/"
+        }
+    }
+}
+```
