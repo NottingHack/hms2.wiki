@@ -33,6 +33,10 @@ The Vagrant enviroment includes xdebug
 
 Xdebug documentation can be found at https://xdebug.org/docs/
 
+Usefull Laracast videos
+https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/19
+https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20
+
 ###PHPStorm
 PHPStorem has build in support
 Setup via Debug "Edit configurations" -> "Add New Configuration" -> "PHP Web Aplication". 
