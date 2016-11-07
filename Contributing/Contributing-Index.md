@@ -29,22 +29,22 @@ All pull requests need an approving review before they can be merged.
 
 ## Debuging
 
-The Vagrant enviroment includes xdebug
+The Vagrant environment includes xdebug
 
 Xdebug documentation can be found at https://xdebug.org/docs/
 
-Usefull Laracast videos
+Useful Laracast videos
 https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/19
 https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20
 
 ###PHPStorm
-PHPStorem has build in support
-Setup via Debug "Edit configurations" -> "Add New Configuration" -> "PHP Web Aplication". 
+PHPStorm has built in support
+Setup via Debug "Edit configurations" -> "Add New Configuration" -> "PHP Web Application". 
 Absolute path on set should be "/vagrant"
 
 ###SublimeText
 Use the "Xdebug client" via package control and this guide https://www.sitepoint.com/debugging-xdebug-sublime-text-3/
-Use the following in you sublime project settings, replacing with correct path to your working copy
+Use the following in your sublime project settings, replacing with correct path to your working copy
 
 ```
 "settings": {
