@@ -29,3 +29,4 @@
 * Tool access logs
 * Owen’s mega event management (**need to upload this definition somewhere**)
 * Auto management of blogs to planet 
+* Note Acceptor - manual reconcile stuck payments 
