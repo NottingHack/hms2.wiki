@@ -26,6 +26,7 @@
 * Finances
   * Record petty cash movements
   * Record invoices that have been scanned
+  * Manually reconcile unmatched bank payments to accounts
 * Tool access logs
 * Owen’s mega event management (**need to upload this definition somewhere**)
 * Auto management of blogs to planet 
