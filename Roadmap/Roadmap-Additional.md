@@ -21,6 +21,7 @@
   * Automatic email
   * Google drive permissions
   * Team Reminder email for Members meeting
+  * Talk (discourse) category permissions
 * Member email addresses @member.nottinghack.org.uk
 * Better young hacker signup and tracking
 * Finances
