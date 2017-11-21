@@ -38,3 +38,5 @@
   * Initial email to all members with new code
   * 2 day reminder to all members
   * Code changed email to trustees with link to confirm the change happened (update codes on the access page)
+* Membership signup, grey list addresses
+  * check address against grey list and require trustee approval, rather than membership team
