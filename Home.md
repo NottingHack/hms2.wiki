@@ -17,7 +17,7 @@ Details of the User and Profile tables, and how they relate to one another. The 
 
 ## The Frontend
 
-Our frontend is based on [[Foundation 6|http://foundation.zurb.com/]]. Find details on how we have implemented this here.
+Our frontend is based on [[Bootstrap 4|http://getbootstrap.com/]]. Find details on how we have implemented this here.
 
 ## Application Structure
 
