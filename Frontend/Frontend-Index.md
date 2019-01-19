@@ -1,3 +1,5 @@
+# **This is outdated as we moved to Bootstrap 4**
+
 # Technologies
 
 The HMS2 frontend is based on Foundation Sites 6. Foundation's SASS stylesheets are compiled along with custom SASS to produce the final stylesheet.
