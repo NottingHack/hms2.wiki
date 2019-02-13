@@ -42,3 +42,6 @@
 * Membership signup, grey list addresses
   * check address against grey list and require trustee approval, rather than membership team
 * Active Project reminder email
+* asset register 
+  * pat test records
+  * pat test schedule reminder
