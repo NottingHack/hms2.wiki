@@ -45,3 +45,4 @@
 * asset register 
   * pat test records
   * pat test schedule reminder
+* support multiple label printers and possible label size by printer
