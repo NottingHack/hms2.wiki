@@ -47,3 +47,4 @@
   * pat test schedule reminder
 * support multiple label printers and possible label size by printer
 * Assign Unmatched Bank Transactions as snackspace payments
+* tool add free/pledge laser time to a members account
