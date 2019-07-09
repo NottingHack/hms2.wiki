@@ -18,13 +18,13 @@
   * Snackspace vs Tool usage
   * Access log interface (see who's used the space for a given period of time)
 * Team member management
-  * Automatic email
+  * <s>Automatic email</s>
   * Google drive permissions
   * Team Reminder email for Members meeting
   * Talk (discourse) category permissions
   * Responsible trustees assignment 
 * Member email addresses @member.nottinghack.org.uk
-* Better young hacker signup and tracking
+* <s>Better young hacker signup and tracking</s>
 * Finances
   * Record petty cash movements
   * Record invoices that have been scanned
