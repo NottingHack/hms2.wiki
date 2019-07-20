@@ -5,7 +5,7 @@
   * Paypal (NO - Nottingham Hackspace doesn't work with PayPal)
   * Bitcoin (NO - ha!)
 * Tool statuses (api)
-* Snackspace invoices
+* ~~Snackspace invoices~~
 * Tool induction requests (replace form)
 * Resource request  (replace form)
 * Broken tool reporting (replace form)
@@ -18,13 +18,13 @@
   * Snackspace vs Tool usage
   * Access log interface (see who's used the space for a given period of time)
 * Team member management
-  * <s>Automatic email</s>
+  * ~~Automatic email~~
   * Google drive permissions
   * Team Reminder email for Members meeting
   * Talk (discourse) category permissions
   * Responsible trustees assignment 
 * Member email addresses @member.nottinghack.org.uk
-* <s>Better young hacker signup and tracking</s>
+* ~~Better young hacker signup and tracking~~
 * Finances
   * Record petty cash movements
   * Record invoices that have been scanned
