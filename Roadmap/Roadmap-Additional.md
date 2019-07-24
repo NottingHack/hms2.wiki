@@ -14,7 +14,7 @@
 * Tool induction reports
   * View induction status on profile, maintainer viewable
 * Trustee / Finance reports
-  * Low payers audit
+  * ~~Low payers audit~~
   * Snackspace vs Tool usage
   * Access log interface (see who's used the space for a given period of time)
 * Team member management
