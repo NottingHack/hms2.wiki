@@ -20,7 +20,7 @@
 * Team member management
   * ~~Automatic email~~
   * Google drive permissions
-  * Team Reminder email for Members meeting
+  * ~~Team Reminder email for Members meeting~~
   * Talk (discourse) category permissions
   * Responsible trustees assignment 
 * Member email addresses @member.nottinghack.org.uk
