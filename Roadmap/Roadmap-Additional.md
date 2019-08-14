@@ -1,7 +1,8 @@
 * Snackspace online payments
-  * Stripe
-  * GoCardless
+  * ~~Stripe~~
+  * ~~GoCardless~~
   * Bank transfer (NO - would be easy to setup, but easy for members to get wrong - manual work)
+    * Done for ex members
   * Paypal (NO - Nottingham Hackspace doesn't work with PayPal)
   * Bitcoin (NO - ha!)
 * Tool statuses (api)
