@@ -13,7 +13,7 @@
 * Tool maintenance admin control
   * Place tool in maintenance mode
 * Tool induction reports
-  * View induction status on profile, maintainer viewable
+  * ~~View induction status on profile, maintainer viewable~~
 * Trustee / Finance reports
   * ~~Low payers audit~~
   * Snackspace vs Tool usage
