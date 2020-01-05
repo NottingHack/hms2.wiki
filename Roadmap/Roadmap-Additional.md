@@ -33,7 +33,7 @@
 * Tool access logs
 * Owen’s mega event management (**need to upload this definition somewhere**)
 * Auto management of blogs to planet 
-* Note Acceptor - manual reconcile stuck payments 
+* ~~Note Acceptor - manual reconcile stuck payments ~~
 * Door code change notification email and reminder
   * Ability to schedule a change for a future date (at least two weeks time and during a Wednesday open night)
   * Store new code (and for which doors)
@@ -47,6 +47,6 @@
   * pat test records
   * pat test schedule reminder
 * support multiple label printers and possible label size by printer
-* Assign Unmatched Bank Transactions as snackspace payments
+* ~~Assign Unmatched Bank Transactions as snackspace payments~~
 * tool add free/pledge laser time to a members account
 * vending machine hide product from locations select2
