@@ -16,7 +16,7 @@
   * ~~View induction status on profile, maintainer viewable~~
 * Trustee / Finance reports
   * ~~Low payers audit~~
-  * Snackspace vs Tool usage
+  * ~~Snackspace vs Tool usage~~
   * Access log interface (see who's used the space for a given period of time)
 * Team member management
   * ~~Automatic email~~
@@ -29,7 +29,7 @@
 * Finances
   * Record petty cash movements
   * Record invoices that have been scanned
-  * Manually reconcile unmatched bank payments to accounts
+  * ~~Manually reconcile unmatched bank payments to accounts~~
 * Tool access logs
 * Owen’s mega event management (**need to upload this definition somewhere**)
 * Auto management of blogs to planet 
