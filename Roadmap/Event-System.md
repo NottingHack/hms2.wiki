@@ -1,6 +1,6 @@
 
 
-#Owen's orignal email from 16th May 2016
+# Owen's original email from 16th May 2016
 
 Hi Software Team,
 
