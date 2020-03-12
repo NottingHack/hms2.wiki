@@ -10,14 +10,15 @@ Here's a link to the feature request pondering I've been doing following chats i
 
 The idea would be to simplify the way Events are booked, announced and managed between the various teams (primarily Events, Membership & Comms).  So in a "user story" world I guess the index cards would read:
 
-As a member of the Events team
-I need a simple way to book, update and cancel events
+As a member of the Events team  
+I need a simple way to book, update and cancel events  
 So that
 * A google calendar appointment is created, edited or cancelled
 * (optional) An event is created, edited or cancelled in Eventbrite
 * (optional) An event is created, edited or cancelled on Facebook
 * A message is sent to Membership so they can arrange cover if needed
 * A message is sent to Comms so they can promote the event that includes links to the content for the event
+
 I know that's a "epic" and really ought to be broken down in to individual user stories; I can do that if it would help?
 
 Thanks,
@@ -56,28 +57,23 @@ Areas in the space we could consider bookable
 * Kitchen
 * CNC Area
 * Electronics area
+
 should also allow for off site events (EMF, AGM)
 
 I see three types of space booking
-* Open attendance
-* Registered attendance
-* Closed attendance
-
-### Open
-the space is being used for an event open for anyone to just turn up and get involved  
-thing the Monthly members meeting, bad movie night, Festivus, pizza making, Nottinghack Comics Making  
-even if an area is reserved we don't mind if you stick you head in and join the fun  
-
-### Registered
-the space is being used for an event that requires pre registration to attend  
-be it a paid or unpaid event  
-think Arduino workshop, CNC engraving workshop, etc  
-
-### Closed
-strict invite only event  
-think trustee meeting, complaint meeting (though this should really be held of site),   
-could also be used to area maintenance/renovations? kitchen revamp  
-the area reserved should be considered out of bounds to anyone not invited  
+* **Open attendance**  
+   the space is being used for an event open for anyone to just turn up and get involved  
+   thing the Monthly members meeting, bad movie night, Festivus, pizza making, Nottinghack Comics Making  
+   even if an area is reserved we don't mind if you stick you head in and join the fun  
+* **Registered attendance**  
+   the space is being used for an event that requires pre registration to attend  
+   be it a paid or unpaid event  
+   think Arduino workshop, CNC engraving workshop, etc  
+* **Closed attendance**  
+   strict invite only event  
+   think trustee meeting, complaint meeting (though this should really be held of site),   
+   could also be used to area maintenance/renovations? kitchen revamp  
+   the area reserved should be considered out of bounds to anyone not invited  
 
 might also need to consider public or members only, which could take this to 5 types  
 * open to public (Nottinghack Comics Making)
