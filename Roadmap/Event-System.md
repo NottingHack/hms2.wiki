@@ -40,3 +40,62 @@ Talk to Matt/James/Rob on a Wednesday evening, or write up some notes on what yo
   * Priority being updating the Calendar
   * Items being posted to FB or EB would need to be optional as not all calendar items should have FB events and even less will require tickets
 
+
+
+# Matt's brain dump (2020-03-12)Event System with area booking/reservation
+Booking of the an area within the hackspace is a different problem space to usage booking of a tool. As such this needs a different approach 
+
+Areas in the space we could consider bookable
+* Classroom
+* Blueroom
+* Studio
+* Comfey Area
+* General Workshop
+* Metalworking area
+* Craft room
+* Kitchen
+* CNC Area
+* Electronics area
+should also allow for off site events (EMF, AGM)
+
+I see three types of space booking
+* Open attendance
+* Registered attendance
+* Closed attendance
+
+### Open
+the space is being used for an event open for anyone to just turn up and get involved  
+thing the Monthly members meeting, bad movie night, Festivus, pizza making, Nottinghack Comics Making  
+even if an area is reserved we don't mind if you stick you head in and join the fun  
+
+### Registered
+the space is being used for an event that requires pre registration to attend  
+be it a paid or unpaid event  
+think Arduino workshop, CNC engraving workshop, etc  
+
+### Closed
+strict invite only event  
+think trustee meeting, complaint meeting (though this should really be held of site),   
+could also be used to area maintenance/renovations? kitchen revamp  
+the area reserved should be considered out of bounds to anyone not invited  
+
+might also need to consider public or members only, which could take this to 5 types  
+* open to public (Nottinghack Comics Making)
+* open to members (bad movie night?)
+* registration open to anyone (Ardunio workshop)
+* registration open to members only (Artemis)
+* closed invite only (trustee meeting)
+
+
+Creation of an event should be open to all members but have review from the events team (if we reinstate it) and final approval of trustees by Resolution (Constitution 6.3)
+
+having the nice HMS2 calender to show events and indicate if an associated area is booked is good for information display but creation/update of events is much more involved that just dragging a box on the calender so this process should really start with a detailed form not fullcalendar 
+
+
+recurring events like members meeting also need to be considered, allowing them to be bulk scheduled into the future  
+changes to next or a future event should not effect proceeding events  
+changes could effect one event or all future events, if change a single event then a derivation needs to be created from the recurring event template(?)  
+
+
+
+
