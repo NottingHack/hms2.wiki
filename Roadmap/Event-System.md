@@ -43,7 +43,8 @@ Talk to Matt/James/Rob on a Wednesday evening, or write up some notes on what yo
 
 
 
-# Matt's brain dump (2020-03-12)Event System with area booking/reservation
+# Matt's brain dump (2020-03-12)  
+## Event System with area booking/reservation
 Booking of the an area within the hackspace is a different problem space to usage booking of a tool. As such this needs a different approach 
 
 Areas in the space we could consider bookable
