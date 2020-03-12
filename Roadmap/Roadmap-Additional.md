@@ -23,7 +23,7 @@
   * Google drive permissions
   * ~~Team Reminder email for Members meeting~~
   * Talk (discourse) category permissions
-  * Responsible trustees assignment 
+  * Responsible trustees assignment
 * Member email addresses @member.nottinghack.org.uk
 * ~~Better young hacker signup and tracking~~
 * Finances
@@ -31,8 +31,8 @@
   * Record invoices that have been scanned
   * ~~Manually reconcile unmatched bank payments to accounts~~
 * Tool access logs
-* Owen’s mega event management (**need to upload this definition somewhere**)
-* Auto management of blogs to planet 
+* Owen’s mega event management (**need to upload this definition somewhere**) [[Event System|Event-System]]
+* Auto management of blogs to planet
 * ~~Note Acceptor - manual reconcile stuck payments~~
 * Door code change notification email and reminder
   * Ability to schedule a change for a future date (at least two weeks time and during a Wednesday open night)
@@ -43,7 +43,7 @@
 * Membership signup, grey list addresses
   * check address against grey list and require trustee approval, rather than membership team
 * Active Project reminder email
-* asset register 
+* asset register
   * pat test records
   * pat test schedule reminder
 * support multiple label printers and possible label size by printer
