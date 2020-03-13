@@ -94,5 +94,15 @@ changes to next or a future event should not effect proceeding events
 changes could effect one event or all future events, if change a single event then a derivation needs to be created from the recurring event template(?)  
 
 
+## Eventbrite
+intergrate or replace?  
+eventbrite has an api so we could create the eventbrite listing from HMS listing  
+but fees are quite high considering now we have working stripe  
+EB £0.49 + 6.5% / per paid ticket (+20% UK VAT)  
+Stripe 20p + 1.4%
 
+example the cnc workshop is £25 + fees of 2.54, so £27.54 to the customer  
+looks like we are directly passing that cost onto the customer
 
+stripe would be £25 to customer  55p fees so we would only see £24.45  
+with stripe we can not pass on fees to the customer
