@@ -18,6 +18,7 @@
   * ~~Low payers audit~~
   * ~~Snackspace vs Tool usage~~
   * ~~Access log interface (see who's used the space for a given period of time)~~
+  * Register of Members, ie legal company members for HMRC if ever needed, basically just csv/pdf of MEMBER_CURRENT
 * Team member management
   * ~~Automatic email~~
   * Google drive permissions
