@@ -1,8 +1,9 @@
-Version 2 of the Hackspace Management System will be written from the ground up in Laravel. If you would like to help, please see the [[How to Contribute|Contributing-Index]] page.
+Version 2 of the Hackspace Management System has been written from the ground up in Laravel. If you would like to help, please see the [[How to Contribute|Contributing-Index]] page.
 
 You can also attend on of the Software Team's [[hack days|Contributing-Software Team]].
 
-Development is still in the early stages, so there is not much information on how to [[install the system|Installation]] yet.
+Development of most of the original features and some new ones is done, and Notinghack went live with version 2.0 around July 2019.
+There is not much information on how to [[deploy the system|Installation]] yet.
 
 The development information is broken down into sections, accessible from the right hand menu.
 
@@ -17,7 +18,7 @@ Details of the User and Profile tables, and how they relate to one another. The 
 
 ## The Frontend
 
-Our frontend is based on [[Bootstrap 4|http://getbootstrap.com/]]. Find details on how we have implemented this here.
+Our frontend is based on [Bootstrap 4](http://getbootstrap.com/). Find details on how we have implemented this here.
 
 ## Application Structure
 

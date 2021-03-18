@@ -2,9 +2,9 @@
 
 # Technologies
 
-The HMS2 frontend is based on Foundation Sites 6. Foundation's SASS stylesheets are compiled along with custom SASS to produce the final stylesheet.
+The HMS2 frontend is based on Bootstrap. Bootstrap's SASS stylesheets are compiled along with custom SASS to produce the final stylesheet.
 
-No decision is currently made on client scripting technology. Foundation requires jQuery, but as we have no custom scripting at the time of writing we have not decided whether to use JavaScript, ES6, TypeScript or something else.
+Client scripting is done in ES6, heavy components are done with VueJs and a sprinkle of jQuery for smaller bits.
 
 # Guidelines
 
