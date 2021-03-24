@@ -3,7 +3,9 @@ Version 2 of the Hackspace Management System has been written from the ground up
 You can also attend on of the Software Team's [[hack days|Contributing-Software Team]].
 
 Development of most of the original features and some new ones is done, and Notinghack went live with version 2.0 around July 2019.  
-There is not much information on how to [[deploy the system|Installation]] yet.
+There is not much information on how to [[install the system|Installation]] in production yet.  
+There are details on the process for [[deploying a release|Deployment]].
+
 
 The development information is broken down into sections, accessible from the right hand menu.
 
