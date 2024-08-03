@@ -60,6 +60,35 @@ Production should be on the release branch, which when ready it fast forwarded t
   if any file in `routes/` has changed
 
 
-- `npm run production `  
+- `npm run production`  
   if `npm ci` or `ziggy:generate`was ran or any `resources/js/`, `resources/sass/` file has changed  
   regenerate the `js` and `css` assets
+
+
+```
+git pull
+git submodule update --recursive
+git describe --always --tags --dirty >version
+composer install --optimize-autoloader
+npm ci
+php artisan cache:clear
+php artisan migrate
+php artisan doctrine:migrations:migrate
+php artisan hms:database:refresh-views
+php artisan hms:database:refresh-procedures
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+php artisan event:cache
+php artisan auth:clear-resets
+php artisan doctrine:clear:metadata:cache
+php artisan doctrine:clear:query:cache
+php artisan doctrine:clear:result:cache
+php artisan doctrine:generate:proxies
+php artisan permissions:sync
+php artisan meta:sync
+php artisan db:seed --class ContentBlockSeeder
+php artisan horizon:terminate
+php artisan ziggy:generate resources/js/ziggy.js
+npm run production 
+```
