@@ -8,7 +8,7 @@ Production should be on the release branch, which when ready it fast forwarded t
   update the submodule's (can be skipped)
 - `git describe --always --tags --dirty >version`  
   save the version number
-- `composer install --optimize-autoloader`  
+- `composer install --no-dev --optimize-autoloader`  
   if `composer.json` or `composer.lock` has changed install the new php dependencies
 - `npm ci`  
   if `package.json` or `package-lock.json` has changed install the new js dependencies
@@ -69,7 +69,7 @@ Production should be on the release branch, which when ready it fast forwarded t
 git pull
 git submodule update --recursive
 git describe --always --tags --dirty >version
-composer install --optimize-autoloader
+composer install --no-dev --optimize-autoloader
 npm ci
 php artisan cache:clear
 php artisan migrate
